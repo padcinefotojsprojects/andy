@@ -3,12 +3,12 @@
 /*
  * Motor esférico 360° próprio.
  * Dependências externas: nenhuma. Renderização: WebGL 1.0 nativo.
- * Imagem padrão: ./panorama.jpg (equiretangular, proporção 2:1).
+ * Imagem padrão: ./image/andy-square.png (equiretangular, proporção 2:1).
  * Opcional: window.TOUR_CONFIG antes de engine.js, com { image: 'caminho.jpg' }.
  */
 (() => {
   const CONFIG = Object.assign({
-    image: './image/andy.png',
+    image: './image/andy-square.png',
     sphereSegments: 96,
     sphereRings: 48,
     initialYaw: 0,
